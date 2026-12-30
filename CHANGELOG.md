@@ -8,6 +8,7 @@ Editorial revision. No theorem, constant, displayed formula, proof argument or t
 - Parts of Theorems 1.1 and 1.2 are numbered (i)–(vi), matching the citations in the text.
 - The unpublished note of 1 November 2026 is no longer a numbered reference; references [8]–[12] are now [7]–[11].
 - Proposition 7.1 cites Theorem 1 of Bourgain–Gamburd [2]. Journal details added for Varjú [5].
-- The numerical script and its recorded output are unchanged from version 1.4.0.
+- Added the repository URL, DOI and alphaXiv link, and a "How to cite" section.
+- The numerical script and its recorded output are unchanged from version 1.4.0, apart from these links in the header text.
 
 Conjecture 7.2 remains open. This is a preprint and has not been peer reviewed.

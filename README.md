@@ -6,11 +6,10 @@
 
 - **Authors:** Roger Cooperman ([ORCID 0009-0009-5011-2135](https://orcid.org/0009-0009-5011-2135)) and A.E. Petrunina V.V. ([ORCID 0009-0002-4595-736X](https://orcid.org/0009-0002-4595-736X)).
 - **Version:** 1.4.1, 30 December 2026.
-- **GitHub:** [GITHUB PLACEHOLDER]
-- **DOI:** [DOI PLACEHOLDER]
+- **GitHub:** <https://github.com/teknoquants/A-QUADRATIC-SPECTRAL-GAP-FOR-THE-OCTAHEDRAL-GATE-FAMILY>
+- **DOI:** [10.5281/zenodo.25795907](https://doi.org/10.5281/zenodo.25795907)
+- **alphaXiv:** <https://www.alphaxiv.org/abs/2612.octahedral-gate-spectral-gap>
 - **License:** [MIT](LICENSE).
-
-The GitHub and DOI entries are literal placeholders until the repository URL and DOI are assigned.
 
 ## Contents
 
@@ -57,7 +56,13 @@ The black-and-gold typesetting is separate from the mathematics in the editable 
 
 ## Repository metadata
 
-Replace the literal GitHub and DOI placeholders in the manuscript sources, README, Python module, requirements comments and recorded metadata before publication. Regenerate the PDF and diagnostic log, then regenerate the checksums.
+The repository URL, DOI and alphaXiv link appear in the manuscript sources, README, `CITATION.cff`, Python module, requirements comments and recorded log, as applicable. After any change to these files, regenerate the PDF and the checksums.
+
+## How to cite
+
+Roger Cooperman and A.E. Petrunina V.V., “A Quadratic Spectral Gap for the Octahedral Gate Family up to Super-Polynomially Large Spin,” version 1.4.1, 30 December 2026.  
+alphaXiv: <https://www.alphaxiv.org/abs/2612.octahedral-gate-spectral-gap>  
+DOI: <https://doi.org/10.5281/zenodo.25795907>
 
 ## License
 

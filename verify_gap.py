@@ -2,8 +2,9 @@
 # Copyright (c) 2026 Roger Cooperman; A.E. Petrunina V.V.
 """Numerical diagnostics for Octahedral Spectral Gap v1.4.0.
 
-GitHub: [GITHUB PLACEHOLDER]
-DOI: [DOI PLACEHOLDER]
+GitHub: https://github.com/teknoquants/A-QUADRATIC-SPECTRAL-GAP-FOR-THE-OCTAHEDRAL-GATE-FAMILY
+DOI: https://doi.org/10.5281/zenodo.25795907
+alphaXiv: https://www.alphaxiv.org/abs/2612.octahedral-gate-spectral-gap
 License: MIT (see LICENSE).
 
 Requires Python 3, NumPy, SciPy. Run: python verify_gap_v140.py
@@ -242,8 +243,8 @@ def spectral_checks():
 
 if __name__ == "__main__":
     print("Verification of v1.4.0 (floating point, non-certifying)")
-    print("GitHub: [GITHUB PLACEHOLDER]")
-    print("DOI: [DOI PLACEHOLDER]")
+    print("GitHub: https://github.com/teknoquants/A-QUADRATIC-SPECTRAL-GAP-FOR-THE-OCTAHEDRAL-GATE-FAMILY")
+    print("DOI: https://doi.org/10.5281/zenodo.25795907")
     print("License: MIT (see LICENSE)")
     print("Python", sys.version.split()[0], "NumPy", np.__version__, "SciPy", scipy.__version__)
     commutator_checks()

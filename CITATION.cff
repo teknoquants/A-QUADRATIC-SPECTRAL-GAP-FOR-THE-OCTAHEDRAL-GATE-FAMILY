@@ -17,6 +17,13 @@ keywords:
   - Clifford group
   - random walks on compact groups
 
-# Replace these placeholders and uncomment after assignment:
-# doi: "[DOI PLACEHOLDER]"
-# repository-code: "[GITHUB PLACEHOLDER]"
+doi: "10.5281/zenodo.25795907"
+repository-code: "https://github.com/teknoquants/A-QUADRATIC-SPECTRAL-GAP-FOR-THE-OCTAHEDRAL-GATE-FAMILY"
+url: "https://www.alphaxiv.org/abs/2612.octahedral-gate-spectral-gap"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25795907"
+    description: "Zenodo record"
+  - type: url
+    value: "https://www.alphaxiv.org/abs/2612.octahedral-gate-spectral-gap"
+    description: "alphaXiv page"

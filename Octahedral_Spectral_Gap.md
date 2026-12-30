@@ -8,8 +8,9 @@ Roger Cooperman (ORCID 0009-0009-5011-2135) and A.E. Petrunina V.V. (ORCID 0009-
 
 **Version 1.4.1 · 30 December 2026**
 
-**GitHub:** [GITHUB PLACEHOLDER]  
-**DOI:** [DOI PLACEHOLDER]  
+**GitHub:** <https://github.com/teknoquants/A-QUADRATIC-SPECTRAL-GAP-FOR-THE-OCTAHEDRAL-GATE-FAMILY>  
+**DOI:** <https://doi.org/10.5281/zenodo.25795907>  
+**alphaXiv:** <https://www.alphaxiv.org/abs/2612.octahedral-gate-spectral-gap>  
 **License:** MIT (see LICENSE)
 
 ## Abstract
@@ -468,6 +469,12 @@ unitary designs with a system-size independent number of non-Clifford gates,” 
 Phys. 397 (2023), 995–1041.
 
 [11] H. Zhu, “Multiqubit Clifford groups are unitary 3-designs,” Phys. Rev. A 96 (2017), 062336.
+
+## How to cite
+
+Roger Cooperman and A.E. Petrunina V.V., “A Quadratic Spectral Gap for the Octahedral Gate Family up to Super-Polynomially Large Spin,” version 1.4.1, 30 December 2026.  
+alphaXiv: <https://www.alphaxiv.org/abs/2612.octahedral-gate-spectral-gap>  
+DOI: <https://doi.org/10.5281/zenodo.25795907>
 
 ## MIT License
 

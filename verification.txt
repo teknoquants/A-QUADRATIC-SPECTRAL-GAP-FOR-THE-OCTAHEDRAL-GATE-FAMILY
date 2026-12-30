@@ -1,6 +1,6 @@
 Verification of v1.4.0 (floating point, non-certifying)
-GitHub: [GITHUB PLACEHOLDER]
-DOI: [DOI PLACEHOLDER]
+GitHub: https://github.com/teknoquants/A-QUADRATIC-SPECTRAL-GAP-FOR-THE-OCTAHEDRAL-GATE-FAMILY
+DOI: https://doi.org/10.5281/zenodo.25795907
 License: MIT (see LICENSE)
 Python 3.12.16 NumPy 2.3.5 SciPy 1.17.0
 Comm. coefficient diagnostic: 10,000 angle pairs
