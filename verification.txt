@@ -1,0 +1,27 @@
+Verification of v1.4.0 (floating point, non-certifying)
+GitHub: [GITHUB PLACEHOLDER]
+DOI: [DOI PLACEHOLDER]
+License: MIT (see LICENSE)
+Python 3.12.16 NumPy 2.3.5 SciPy 1.17.0
+Comm. coefficient diagnostic: 10,000 angle pairs
+  minimum selected ratio  = 0.7551610827246144
+  maximum orthogonal ratio= 1.0
+  perpendicular min ratio = 0.9276894753223136
+  .9588^2 sqrt(2/3)       = 0.7506032166156114
+  71 scalar iteration checks through k=100 (including k=51).
+  These checks illustrate; the proof, not sampling, establishes all k.
+Exact formula diagnostics at 202 angles:
+  largest spin-4 absolute discrepancy = 9.471590178833367e-16
+  largest spin-6 absolute discrepancy = 3.625572064791527e-16
+  analytic strict comparison at all sampled angles: PASS
+  near endpoint theta=0, use absolute errors (not relative errors).
+TABLE 0.3 33 0.107686453(20) 0.004554708(8) 0.004612509(30) 0.032305936(20)
+TABLE 0.2 75 0.125442619(4) 0.004366168(12) 0.004353747(73) 0.035790546(32)
+TABLE 0.1 300 0.131312721(4) 0.003370093(28) 0.004060357(262) 0.039743571(64)
+TABLE 0.05 200 0.132825106(4) 0.002904202(60) 0.006350681(178) 0.040405837(124)
+TABLE 0.333333333333 300 0.067942909(296) 0.004057069(8) 0.000229537(296) 0.022647636(296)
+TABLE 0.2 300 0.125442619(4) 0.004366168(12) 0.000844369(285) 0.035381973(160)
+Number of applicable spectral/displacement checks: {'polynomial': 5515, 'low': 99, 'one_commutator': 603, 'descent': 1004, 'balanced': 500, 'comparison': 1103, 'fixed_order': 1783}
+The last two table rows also sample j > 3/theta^2.
+No numerical test certifies the much larger theoretical cutoffs.
+ALL DIAGNOSTIC CHECKS PASSED

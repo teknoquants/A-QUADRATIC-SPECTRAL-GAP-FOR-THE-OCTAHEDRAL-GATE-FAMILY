@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "A Quadratic Spectral Gap for the Octahedral Gate Family up to Super-Polynomially Large Spin"
+authors:
+  - family-names: Cooperman
+    given-names: Roger
+    orcid: "https://orcid.org/0009-0009-5011-2135"
+  - name: "A.E. Petrunina V.V."
+    orcid: "https://orcid.org/0009-0002-4595-736X"
+version: "1.4.1"
+date-released: "2026-12-30"
+license: MIT
+keywords:
+  - spectral gap
+  - SU(2)
+  - binary octahedral group
+  - Clifford group
+  - random walks on compact groups
+
+# Replace these placeholders and uncomment after assignment:
+# doi: "[DOI PLACEHOLDER]"
+# repository-code: "[GITHUB PLACEHOLDER]"
